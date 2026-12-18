@@ -1,0 +1,27 @@
+.shows__image {
+  aspect-ratio: 4 / 5;
+}
+
+.shows__feature {
+  cursor: default;
+}
+
+.shows__summary {
+  margin-top: calc(var(--s-3) * -1);
+}
+
+.shows__session-text {
+  display: flex;
+  justify-content: space-between;
+  gap: var(--s-3);
+  font-variant-numeric: tabular-nums;
+}
+
+.shows__session-when {
+  font-weight: 600;
+}
+
+.shows__session-left {
+  color: var(--ink-2);
+  white-space: nowrap;
+}

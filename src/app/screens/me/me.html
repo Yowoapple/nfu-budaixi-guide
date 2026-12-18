@@ -1,0 +1,32 @@
+<section class="screen" data-screen="me" aria-label="我的">
+  <div class="screen__scroll" data-scroll>
+    <div class="screen__inner">
+      <h1 class="screen-title">我的</h1>
+      <section class="section">
+        <h2 class="section-title">我的預約</h2>
+        <div class="me__bookings" data-me-bookings></div>
+        <div class="me__empty" data-me-empty hidden>
+          <p class="body-text">還沒有預約，週末的金光大戲院等你來看戲。</p>
+          <button class="button button--quiet" type="button" data-pressable data-me-go>看看節目</button>
+        </div>
+      </section>
+      <section class="section">
+        <h2 class="section-title">集章本</h2>
+        <button class="card me-stamps" type="button" data-pressable="0.97" data-me-stamps>
+          <span class="me-stamps__seals" data-me-stamp-seals aria-hidden="true"></span>
+          <span class="me-stamps__text"><span class="me-stamps__count" data-me-stamp-count></span><i data-icon="caret-right"></i></span>
+        </button>
+      </section>
+      <section class="section">
+        <h2 class="section-title">收藏</h2>
+        <div class="me__favorites" data-me-favorites></div>
+        <p class="body-text" data-me-favorites-empty hidden>在首頁長按展覽卡片，就能收藏起來。</p>
+      </section>
+      <button class="settings-row me__settings" type="button" data-pressable="0.98" data-me-settings>
+        <i data-icon="gear"></i>
+        <span class="settings-row__label">設定</span>
+        <i data-icon="caret-right"></i>
+      </button>
+    </div>
+  </div>
+</section>

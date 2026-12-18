@@ -1,0 +1,40 @@
+.stepper {
+  display: grid;
+  grid-template-columns: 56px 1fr 56px;
+  align-items: center;
+  height: 64px;
+  padding: var(--s-1);
+  border-radius: var(--r-card);
+  background: var(--surface-2);
+}
+
+.stepper__button {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  padding: 0;
+  border: 0;
+  border-radius: calc(var(--r-card) - var(--s-1));
+  background: var(--surface);
+  color: var(--ink);
+  box-shadow: 0 0 0 1px var(--line);
+  cursor: pointer;
+  touch-action: manipulation;
+  transition: opacity 160ms ease, color 160ms ease;
+}
+
+.stepper__button .icon {
+  width: 22px;
+  height: 22px;
+}
+
+.stepper__button[aria-disabled="true"] {
+  opacity: 0.38;
+}
+
+.stepper__value {
+  justify-self: center;
+  font-size: var(--t-headline);
+  font-weight: 600;
+}

@@ -1,0 +1,85 @@
+.map-page__bar {
+  justify-content: flex-start;
+  gap: var(--s-3);
+}
+
+.map-page__floors {
+  border-radius: var(--r-pill);
+  background: var(--glass-fill);
+}
+
+.map-page__floors.choice {
+  padding: var(--s-1);
+  border-radius: var(--r-pill);
+}
+
+.map-page__floors .choice__lens {
+  border-radius: var(--r-pill);
+}
+
+.map-page__floors .choice__option {
+  min-height: 36px;
+  padding: 0 var(--s-5);
+  border-radius: var(--r-pill);
+  place-content: center;
+  justify-items: center;
+  line-height: 1;
+}
+
+.map-page__viewport {
+  position: absolute;
+  inset: 0 0 var(--chrome-bottom);
+  overflow: hidden;
+  touch-action: none;
+  cursor: grab;
+}
+
+.map-page__canvas {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: calc(var(--safe-top) + var(--s-9)) var(--s-2) 0;
+  transform-origin: 0 0;
+  will-change: transform;
+}
+
+.map-card {
+  position: absolute;
+  left: var(--gutter);
+  right: var(--gutter);
+  bottom: var(--chrome-bottom);
+  z-index: 3;
+  display: grid;
+  gap: var(--s-2);
+  padding: var(--s-5);
+  border-radius: var(--r-card);
+  visibility: hidden;
+  background: var(--glass-fill-strong);
+}
+
+.map-card__title {
+  margin: 0;
+  font-size: var(--t-headline);
+  font-weight: 700;
+}
+
+.map-card__text {
+  margin: 0;
+  color: var(--ink-2);
+}
+
+.map-card__actions {
+  display: flex;
+  gap: var(--s-2);
+  margin-top: var(--s-2);
+}
+
+.map-card__actions:empty {
+  display: none;
+}
+
+.map-card__actions .button {
+  flex: 1;
+  padding: 0 var(--s-4);
+}

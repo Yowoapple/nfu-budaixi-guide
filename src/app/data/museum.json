@@ -1,0 +1,15 @@
+{
+  "name": "雲林布袋戲館",
+  "address": "雲林縣虎尾鎮林森路一段 498 號",
+  "hours": {
+    "open": "10:00",
+    "close": "18:00",
+    "closedWeekdays": [1, 2]
+  },
+  "admission": "免費入場",
+  "building": {
+    "built": "1922",
+    "former": "虎尾郡役所",
+    "reopened": "2007"
+  }
+}

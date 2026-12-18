@@ -1,0 +1,30 @@
+.pager {
+  overflow: hidden;
+  touch-action: pan-y;
+  outline: none;
+}
+
+.pager__track {
+  display: flex;
+  will-change: transform;
+}
+
+.pager__dots {
+  display: flex;
+  justify-content: center;
+  gap: var(--s-2);
+}
+
+.pager__dot {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: var(--line-strong);
+  transition: width var(--spring-release-duration) var(--spring-release), background-color 200ms ease;
+}
+
+.pager__dot.is-current {
+  width: 22px;
+  border-radius: var(--r-pill);
+  background: var(--accent);
+}

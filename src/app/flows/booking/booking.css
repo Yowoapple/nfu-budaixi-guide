@@ -1,0 +1,76 @@
+.booking {
+  display: grid;
+  gap: var(--s-5);
+}
+
+.booking__title {
+  margin: 0;
+  font-size: var(--t-title);
+  font-weight: 700;
+  line-height: var(--lh-tight);
+  letter-spacing: 0.01em;
+}
+
+.booking__show {
+  margin: calc(var(--s-3) * -1) 0 0;
+  color: var(--ink-2);
+}
+
+.booking__group {
+  display: grid;
+  gap: var(--s-2);
+}
+
+.booking__label {
+  margin: 0;
+  font-size: var(--t-body);
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.submit {
+  position: relative;
+  justify-self: center;
+  overflow: hidden;
+}
+
+.submit__label {
+  transition: none;
+}
+
+.submit__status {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  width: 40px;
+  height: 40px;
+  translate: -50% -50%;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  pointer-events: none;
+}
+
+.submit__ring {
+  stroke-width: 2.6;
+  stroke-dasharray: 0.7 0.3;
+  opacity: 0;
+  transform-origin: 20px 20px;
+}
+
+.submit.is-busy .submit__ring {
+  animation: submit-spin 0.9s linear infinite;
+}
+
+.submit__check {
+  stroke-width: 3.2;
+  stroke-dasharray: 1;
+  stroke-dashoffset: 1;
+}
+
+@keyframes submit-spin {
+  to {
+    rotate: 360deg;
+  }
+}

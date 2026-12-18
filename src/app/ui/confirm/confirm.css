@@ -1,0 +1,29 @@
+.confirm {
+  --confirm-p: 0;
+  position: relative;
+  display: flex;
+  height: 52px;
+}
+
+.confirm__keep {
+  position: absolute;
+  top: 0;
+  left: 0;
+  bottom: 0;
+  width: calc(50% - var(--s-1));
+  opacity: var(--confirm-p);
+  transform: translate3d(calc((1 - var(--confirm-p)) * 24px), 0, 0);
+}
+
+.confirm__main {
+  margin-left: calc(var(--confirm-p) * (50% + var(--s-1)));
+  flex: 1;
+  background: var(--seal-soft);
+  color: var(--seal);
+  transition: background-color 200ms ease, color 200ms ease;
+}
+
+.confirm.is-armed .confirm__main {
+  background: var(--seal);
+  color: #ffffff;
+}

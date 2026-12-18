@@ -1,0 +1,61 @@
+.floor {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: hidden;
+  border-radius: var(--r-card);
+  background: var(--paper-brand);
+}
+
+.guide__map-preview .floor {
+  border-radius: inherit;
+}
+
+.floor__room {
+  cursor: pointer;
+  outline: none;
+  color: var(--ink);
+}
+
+.floor__shape {
+  fill: transparent;
+  stroke-linejoin: round;
+  stroke-width: 2;
+  transition: fill 200ms ease, stroke 200ms ease;
+}
+
+.floor__room:is(.is-selected, :focus-visible) .floor__shape {
+  fill: var(--accent-soft);
+  stroke: var(--accent);
+}
+
+.floor__tag {
+  filter: drop-shadow(0 2px 3px var(--glass-shade));
+}
+
+.floor__paper {
+  fill: var(--surface);
+  stroke: var(--line-strong);
+  transition: fill 180ms ease;
+}
+
+.floor__label {
+  fill: currentColor;
+  font-family: var(--font-sans);
+  font-size: var(--t-small);
+  font-weight: 700;
+}
+
+.floor__stamp {
+  color: var(--seal);
+}
+
+.floor__room.is-selected .floor__paper {
+  fill: var(--accent);
+  stroke: var(--accent-on);
+}
+
+.floor__room.is-selected,
+.floor__room.is-selected .floor__stamp {
+  color: var(--accent-on);
+}

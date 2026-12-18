@@ -1,0 +1,27 @@
+<form class="booking" data-booking novalidate>
+  <h2 class="booking__title">預約座位</h2>
+  <p class="booking__show" data-booking-show></p>
+  <div class="booking__group">
+    <h3 class="booking__label">場次</h3>
+    <div data-booking-sessions></div>
+  </div>
+  <div class="booking__group">
+    <h3 class="booking__label">人數</h3>
+    <div class="stepper" data-booking-party>
+      <button class="stepper__button" type="button" data-step="-1" data-pressable="0.9" aria-label="減少一位"><i data-icon="minus"></i></button>
+      <span class="stepper__value" data-stepper-value></span>
+      <button class="stepper__button" type="button" data-step="1" data-pressable="0.9" aria-label="增加一位"><i data-icon="plus"></i></button>
+    </div>
+  </div>
+  <label class="field booking__group" data-booking-field>
+    <span class="field__label">姓名</span>
+    <input class="field__input" type="text" name="name" autocomplete="name" placeholder="王小明" maxlength="20" data-booking-name>
+  </label>
+  <button class="submit button button--accent button--wide" type="submit" data-booking-submit>
+    <span class="submit__label">確認預約</span>
+    <svg class="submit__status" viewBox="0 0 40 40" aria-hidden="true">
+      <circle class="submit__ring" cx="20" cy="20" r="12" pathLength="1"/>
+      <path class="submit__check" d="M13.5 20.5 18 25 27 15.5" pathLength="1"/>
+    </svg>
+  </button>
+</form>

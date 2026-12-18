@@ -1,0 +1,14 @@
+[
+  {
+    "id": "weekend-golden",
+    "title": "虎尾風雲",
+    "venue": "二樓金光大戲院",
+    "weekdays": [6, 0],
+    "time": "14:30",
+    "minutes": 30,
+    "seatsPerSession": 80,
+    "maxParty": 6,
+    "summary": "少年俠客回到故鄉虎尾，在老戲台前和宿敵重逢，一段刀光與鑼鼓交織的半小時。",
+    "image": "theatre-stage"
+  }
+]

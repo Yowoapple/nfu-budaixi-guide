@@ -1,0 +1,42 @@
+.status-bar {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 2px 22px 0 28px;
+  font-size: 14px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  pointer-events: none;
+  transition: color 240ms ease, opacity 220ms ease;
+}
+
+.status-bar.is-covered {
+  opacity: 0;
+}
+
+.status-bar[data-surface="light"] {
+  color: #16150f;
+}
+
+.status-bar[data-surface="dark"] {
+  color: #f5f3ee;
+}
+
+.status-bar__icons {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.status-bar__icon {
+  fill: currentColor;
+}
+
+.status-bar__icon--battery {
+  margin-left: 2px;
+}

@@ -1,0 +1,21 @@
+<section class="player" data-player role="dialog" aria-modal="true" aria-label="館方宣傳影片" hidden>
+  <div class="player__frame" data-player-frame>
+    <video class="player__media" data-player-video playsinline preload="none" disablepictureinpicture></video>
+    <canvas class="player__media player__still" data-player-still aria-hidden="true"></canvas>
+    <div class="player__chrome" data-player-chrome>
+      <button class="player__close glass glass--dark icon-button" type="button" data-player-close data-pressable="0.9" aria-label="關閉影片"><i data-icon="close"></i></button>
+      <button class="player__toggle glass glass--dark" type="button" data-player-toggle data-pressable="0.9" aria-label="暫停">
+        <i data-icon="play" class="player__icon-play"></i>
+        <i data-icon="pause" class="player__icon-pause"></i>
+      </button>
+      <div class="player__bar glass glass--dark">
+        <span class="player__time" data-player-time>0:00</span>
+        <div class="player__track" data-player-track role="slider" aria-label="播放進度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0">
+          <span class="player__rail"><span class="player__fill" data-player-fill></span></span>
+          <span class="player__knob" data-player-knob></span>
+        </div>
+        <span class="player__time" data-player-duration>0:00</span>
+      </div>
+    </div>
+  </div>
+</section>

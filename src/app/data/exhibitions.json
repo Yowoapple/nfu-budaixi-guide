@@ -1,0 +1,18 @@
+[
+  {
+    "id": "soul-of-craft",
+    "title": "傳藝之魂",
+    "subtitle": "黃海岱與戲偶之道",
+    "place": "一樓特展室",
+    "room": "special",
+    "until": "2027-03-28",
+    "image": "exhibition-cover",
+    "description": "布袋戲宗師黃海岱一生與戲偶為伴，從野台到戲院，把雲林的掌中戲帶向全台。這次特展首度公開家族珍藏的戲偶、劇本與工具，走一趟就能看見一位老師傅如何把一塊木頭雕成有血有肉的角色。",
+    "highlights": [
+      { "title": "家族珍藏戲偶", "text": "數十年前登台演出的老戲偶，衣袍上的金線至今仍閃著光。", "image": "highlight-puppets" },
+      { "title": "手抄劇本", "text": "一字一句寫在泛黃紙頁上的口白，是戲班代代相傳的寶物。", "image": "highlight-scripts" },
+      { "title": "雕刻工具", "text": "刻刀、砂紙與調色碟，一張小桌就是戲偶誕生的地方。", "image": "highlight-tools" },
+      { "title": "戲台模型", "text": "縮小比例的彩樓戲台，看得清楚每一片雕花與彩繪。", "image": "highlight-stage" }
+    ]
+  }
+]

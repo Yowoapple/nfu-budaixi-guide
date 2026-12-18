@@ -1,0 +1,45 @@
+<section class="screen home" data-screen="home" aria-label="首頁">
+  <div class="home__hero" data-home-hero aria-hidden="true">
+    <video class="home__video" data-home-video muted loop playsinline preload="auto" disablepictureinpicture></video>
+    <div class="home__shade" data-home-shade></div>
+  </div>
+  <div class="screen__scroll" data-scroll>
+    <div class="home__stage" data-home-stage>
+      <div class="home__title-row">
+        <h1 class="home__title">雲林布袋戲館</h1>
+        <button class="home__play glass glass--dark" type="button" data-pressable="0.9" data-play aria-label="播放館方宣傳影片"><i data-icon="play"></i></button>
+      </div>
+      <article class="home__today glass glass--dark" data-pressable="0.98">
+        <p class="home__today-line" data-today-title></p>
+        <p class="home__today-line home__today-line--soft" data-today-detail></p>
+      </article>
+    </div>
+    <div class="home__sheet" data-home-sheet>
+      <section class="section home__next">
+        <h2 class="section-title">下一場演出</h2>
+        <p class="home__when" data-next-when></p>
+        <p class="home__countdown" data-next-countdown></p>
+        <p class="body-text" data-next-show></p>
+        <button class="button button--accent home__book" type="button" data-pressable data-book>預約座位</button>
+      </section>
+      <section class="section">
+        <h2 class="section-title">正在展出</h2>
+        <article class="card" role="button" tabindex="0" data-pressable="0.97" data-longpress data-exhibit>
+          <img class="card__image" data-exhibit-image alt="" decoding="async">
+          <span class="card__corner glass glass--dark icon-button home__fav" data-fav aria-hidden="true"><i data-icon="heart" class="home__fav-off"></i><i data-icon="heart-fill" class="home__fav-on"></i></span>
+          <div class="card__overlay glass glass--dark">
+            <p class="card__line" data-exhibit-title></p>
+            <p class="card__line card__line--soft" data-exhibit-subtitle></p>
+          </div>
+        </article>
+      </section>
+      <section class="section" data-pano-section>
+        <h2 class="section-title">館內環景</h2>
+        <button class="card home__pano" type="button" data-pressable="0.97" data-pano-open>
+          <img class="card__image" data-pano-image alt="" decoding="async">
+          <span class="card__overlay glass glass--dark home__pano-label"><i data-icon="globe"></i><span class="card__line">走進金光大戲院</span></span>
+        </button>
+      </section>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,209 @@
+.ticket {
+  --ticket: var(--paper-brand);
+  --letter: #403628;
+  --quiet: #78664e;
+  --line-art: #a18b65;
+  --rule: #b8a583;
+  --stamp: #ac3929;
+  --action: #48613e;
+  --notch: 10px;
+  --edge: var(--s-5);
+  position: relative;
+  color: var(--letter);
+  color-scheme: light;
+  filter: drop-shadow(0 7px 10px rgba(41, 25, 3, 0.13));
+  container-type: inline-size;
+}
+
+.ticket__paper,
+.ticket__stub {
+  background: var(--grain, none), var(--ticket);
+}
+
+.ticket__paper {
+  padding: var(--edge) var(--s-6) var(--s-5);
+  border-radius: var(--edge) var(--edge) 0 0;
+  mask:
+    radial-gradient(circle at left bottom, transparent calc(var(--notch) - 0.5px), #000 var(--notch)) left / 51% 100% no-repeat,
+    radial-gradient(circle at right bottom, transparent calc(var(--notch) - 0.5px), #000 var(--notch)) right / 51% 100% no-repeat;
+}
+
+.ticket__heading,
+.ticket__caption {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: var(--s-4);
+  min-height: 1.5em;
+  color: var(--quiet);
+  font-weight: 500;
+}
+
+.ticket__heading {
+  margin-top: var(--s-1);
+  padding-left: 0.24em;
+  letter-spacing: 0.24em;
+}
+
+.ticket__heading::before,
+.ticket__heading::after {
+  content: '';
+  flex: 1;
+  height: 8px;
+  background: var(--line-art);
+  clip-path: polygon(0 44%, calc(100% - 8px) 44%, calc(100% - 4px) 0, 100% 50%, calc(100% - 4px) 100%, calc(100% - 8px) 56%, 0 56%);
+}
+
+.ticket__heading::after {
+  rotate: 180deg;
+}
+
+.ticket__plate {
+  --pressure: 0;
+  position: relative;
+  display: grid;
+  place-items: center;
+  height: clamp(198px, 78cqw, 320px);
+}
+
+.ticket__mark,
+.ticket__block {
+  position: absolute;
+  display: grid;
+  place-items: center;
+  height: 84%;
+  max-width: 97%;
+  aspect-ratio: 1;
+  user-select: none;
+}
+
+.ticket__mark {
+  pointer-events: none;
+}
+
+.ticket__print {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  rotate: var(--tilt, 0deg);
+  mask: var(--ink-grain, none) var(--offset, 0px) center / 180px;
+}
+
+.ticket__block {
+  --height: 1;
+  z-index: 1;
+  height: 81%;
+  max-width: 86%;
+  margin-top: 8%;
+  padding: 0;
+  border: 0;
+  background: none;
+  cursor: grab;
+  touch-action: none;
+  -webkit-touch-callout: none;
+}
+
+.ticket__block img {
+  width: 100%;
+  pointer-events: none;
+  filter: drop-shadow(0 calc(2px + var(--height) * 16px) calc(2px + var(--height) * 9px) rgba(54, 27, 10, 0.34));
+}
+
+.ticket__plate:has(.ticket__block:not([hidden]))::before {
+  content: '';
+  position: absolute;
+  height: 74%;
+  max-width: 94%;
+  aspect-ratio: 1;
+  border: 1px dashed var(--line-art);
+  border-radius: var(--r-control);
+  opacity: calc(0.9 - var(--pressure) * 0.9);
+}
+
+.ticket__caption time {
+  padding-left: 0.15em;
+  color: var(--stamp);
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  letter-spacing: 0.15em;
+}
+
+.ticket__clue {
+  display: grid;
+  justify-items: center;
+  gap: var(--s-3);
+  max-width: 15em;
+  text-align: center;
+  text-wrap: balance;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+
+.ticket__clue p {
+  margin: 0;
+}
+
+.ticket__clue .icon {
+  width: 32px;
+  height: 32px;
+  color: var(--quiet);
+}
+
+.ticket__stub {
+  position: relative;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--s-2);
+  min-height: 84px;
+  padding: var(--s-3) var(--s-6);
+  border-radius: 0 0 var(--edge) var(--edge);
+  mask:
+    radial-gradient(circle at left top, transparent calc(var(--notch) - 0.5px), #000 var(--notch)) left / 51% 100% no-repeat,
+    radial-gradient(circle at right top, transparent calc(var(--notch) - 0.5px), #000 var(--notch)) right / 51% 100% no-repeat;
+}
+
+.ticket__stub::before {
+  content: '';
+  position: absolute;
+  inset: 0 var(--s-4) auto;
+  height: 1px;
+  background: repeating-linear-gradient(to right, var(--rule) 0 5px, transparent 5px 10px);
+}
+
+.ticket__name {
+  margin: 0;
+  font-size: var(--t-headline);
+  font-weight: 700;
+  letter-spacing: 0.03em;
+}
+
+.ticket__action {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--s-1);
+  min-height: 44px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--action);
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ticket__action-icon .icon {
+  width: 1.3em;
+  height: 1.3em;
+}
+
+@container (width < 320px) {
+  .ticket__paper,
+  .ticket__stub {
+    padding-inline: var(--s-4);
+  }
+
+  .ticket__heading {
+    letter-spacing: 0.1em;
+  }
+}

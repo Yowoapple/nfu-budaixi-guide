@@ -1,0 +1,331 @@
+{
+  "brand-illustration-cutout": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/brand/museum-illustration-cutout.webp",
+        "color": "#080808",
+        "width": 1600,
+        "height": 1600
+      }
+    ]
+  },
+  "brand-building-only": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/brand/museum-building.webp",
+        "color": "#080808",
+        "width": 1600,
+        "height": 762
+      }
+    ]
+  },
+  "app-icon": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/brand/app-icon-foreground.webp",
+        "color": "#080808",
+        "width": 1024,
+        "height": 1024
+      }
+    ]
+  },
+  "nfu-logo-vector": {
+    "delivered": false,
+    "images": []
+  },
+  "building-arch": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/places/building-arch.webp",
+        "color": "#584838",
+        "width": 1200,
+        "height": 1500
+      }
+    ]
+  },
+  "building-facade-dusk": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/places/building-facade-dusk.webp",
+        "color": "#5888c8",
+        "width": 1080,
+        "height": 1920
+      }
+    ]
+  },
+  "theatre-stage": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/places/theatre-stage.webp",
+        "color": "#180808",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "exhibition-cover": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/exhibitions/soul-of-craft.webp",
+        "color": "#080808",
+        "width": 1600,
+        "height": 1200
+      }
+    ]
+  },
+  "highlight-puppets": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/exhibitions/highlight-puppets.webp",
+        "color": "#180808",
+        "width": 1600,
+        "height": 1000
+      }
+    ]
+  },
+  "highlight-scripts": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/exhibitions/highlight-scripts.webp",
+        "color": "#180808",
+        "width": 1600,
+        "height": 1000
+      }
+    ]
+  },
+  "highlight-tools": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/exhibitions/highlight-tools.webp",
+        "color": "#180808",
+        "width": 1600,
+        "height": 1000
+      }
+    ]
+  },
+  "highlight-stage": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/exhibitions/highlight-stage.webp",
+        "color": "#080808",
+        "width": 1600,
+        "height": 1000
+      }
+    ]
+  },
+  "puppet-sheng": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/puppets/sheng.webp",
+        "color": "#181818",
+        "width": 1200,
+        "height": 1500
+      }
+    ]
+  },
+  "puppet-dan": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/puppets/dan.webp",
+        "color": "#181818",
+        "width": 1200,
+        "height": 1500
+      }
+    ]
+  },
+  "puppet-jing": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/puppets/jing.webp",
+        "color": "#181818",
+        "width": 1200,
+        "height": 1500
+      }
+    ]
+  },
+  "puppet-mo": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/puppets/mo.webp",
+        "color": "#181818",
+        "width": 1200,
+        "height": 1500
+      }
+    ]
+  },
+  "puppet-chou": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/puppets/chou.webp",
+        "color": "#181818",
+        "width": 1200,
+        "height": 1500
+      }
+    ]
+  },
+  "puppet-za": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/puppets/za.webp",
+        "color": "#181818",
+        "width": 1200,
+        "height": 1500
+      }
+    ]
+  },
+  "pano-theatre": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/panoramas/theatre.webp",
+        "color": "#280808",
+        "width": 4096,
+        "height": 2048
+      }
+    ]
+  },
+  "pano-hall": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/panoramas/hall.webp",
+        "color": "#e8d8c8",
+        "width": 4096,
+        "height": 2048
+      }
+    ]
+  },
+  "pano-plaza": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/panoramas/plaza.webp",
+        "color": "#4888b8",
+        "width": 4096,
+        "height": 2048
+      }
+    ]
+  },
+  "floor-plan": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/places/floor-1.webp",
+        "color": "#f8e8d8",
+        "width": 1086,
+        "height": 1448
+      },
+      {
+        "src": "/images/places/floor-2.webp",
+        "color": "#f8f8d8",
+        "width": 1086,
+        "height": 1448
+      }
+    ]
+  },
+  "stamp-stage": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/stamps/stage.webp",
+        "color": "#080808",
+        "width": 1024,
+        "height": 1024
+      }
+    ]
+  },
+  "stamp-dragon": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/stamps/dragon.webp",
+        "color": "#080808",
+        "width": 1024,
+        "height": 1024
+      }
+    ]
+  },
+  "stamp-wall": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/stamps/wall.webp",
+        "color": "#080808",
+        "width": 1024,
+        "height": 1024
+      }
+    ]
+  },
+  "stamp-special": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/stamps/special.webp",
+        "color": "#080808",
+        "width": 1024,
+        "height": 1024
+      }
+    ]
+  },
+  "stamp-office": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/stamps/office.webp",
+        "color": "#a82818",
+        "width": 1024,
+        "height": 1024
+      }
+    ]
+  },
+  "stamp-arch": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/stamps/arch.webp",
+        "color": "#080808",
+        "width": 1024,
+        "height": 1024
+      }
+    ]
+  },
+  "stamp-block": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/stamps/block.webp",
+        "color": "#080808",
+        "width": 1306,
+        "height": 1205
+      }
+    ]
+  },
+  "stamp-postcard": {
+    "delivered": true,
+    "images": [
+      {
+        "src": "/images/stamps/postcard.webp",
+        "color": "#f8e8c8",
+        "width": 1200,
+        "height": 1200
+      }
+    ]
+  }
+}

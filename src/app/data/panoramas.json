@@ -1,0 +1,31 @@
+[
+  {
+    "id": "theatre",
+    "title": "金光大戲院",
+    "slot": "pano-theatre",
+    "placeholderSpan": [100, 61],
+    "hotspots": [
+      { "yaw": 0, "pitch": 4, "title": "戲台", "text": "雕龍描金的木作戲台，每逢週末下午兩點半開演。", "stamp": "stage" },
+      { "yaw": -34, "pitch": -2, "title": "龍柱", "text": "左右兩根盤龍柱守著戲台，是老戲班最講究的門面。", "stamp": "dragon" },
+      { "yaw": 8, "pitch": 21, "title": "燈光", "text": "一排聚光燈照亮布景，讓戲偶的金線刺繡閃閃發亮。" }
+    ]
+  },
+  {
+    "id": "hall",
+    "title": "常設展大廳",
+    "slot": "pano-hall",
+    "placeholderSpan": null,
+    "hotspots": [
+      { "yaw": -11, "pitch": 1, "title": "戲偶牆", "text": "從早期古冊戲到金光戲，一整面牆看盡戲偶的演變。", "stamp": "wall" }
+    ]
+  },
+  {
+    "id": "plaza",
+    "title": "館前廣場",
+    "slot": "pano-plaza",
+    "placeholderSpan": null,
+    "hotspots": [
+      { "yaw": 0, "pitch": 8, "title": "郡役所正門", "text": "1922 年落成的虎尾郡役所，拱門與洗石子外牆保存至今。", "stamp": "arch" }
+    ]
+  }
+]

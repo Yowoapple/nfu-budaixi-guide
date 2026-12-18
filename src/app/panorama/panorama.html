@@ -1,0 +1,17 @@
+<section class="pano" data-pano role="dialog" aria-modal="true" aria-label="館內環景" hidden>
+  <canvas class="pano__canvas" data-pano-canvas></canvas>
+  <img class="pano__cover" data-pano-cover alt="" decoding="async" hidden>
+  <div class="pano__pins" data-pano-pins></div>
+  <div class="pano__top">
+    <button class="pano__close glass glass--dark icon-button" type="button" data-pano-close data-pressable="0.9" aria-label="關閉環景"><i data-icon="close"></i></button>
+    <p class="pano__title glass glass--dark" data-pano-title></p>
+    <button class="pano__gyro glass glass--dark icon-button" type="button" data-pano-gyro data-pressable="0.9" aria-pressed="false" aria-label="跟著手機轉動" hidden><i data-icon="device-rotate"></i></button>
+  </div>
+  <p class="pano__hint glass glass--dark" data-pano-hint><i data-icon="hand-swipe"></i><span>拖曳環顧四周</span></p>
+  <div class="pano__scenes glass glass--dark" data-pano-scenes hidden></div>
+  <article class="pano-card glass glass--dark" data-pano-card aria-live="polite">
+    <h3 class="pano-card__title" data-hotspot-title></h3>
+    <p class="pano-card__text" data-hotspot-text></p>
+    <button class="button button--accent pano-card__action" type="button" data-pressable data-hotspot-action hidden></button>
+  </article>
+</section>

@@ -1,0 +1,39 @@
+.swipe-row {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--r-card);
+}
+
+.swipe-row__content {
+  position: relative;
+  z-index: 1;
+  touch-action: pan-y;
+}
+
+.swipe-row__action {
+  --swipe-stretch: 112px;
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  display: grid;
+  place-items: center;
+  width: var(--swipe-stretch);
+  padding: 0;
+  border: 0;
+  border-radius: var(--r-card);
+  background: var(--seal);
+  color: #ffffff;
+  font-size: var(--t-body);
+  font-weight: 600;
+  opacity: 0;
+  cursor: pointer;
+}
+
+.swipe-row__action-label {
+  transition: scale var(--spring-release-duration) var(--spring-release);
+}
+
+.swipe-row.is-armed .swipe-row__action-label {
+  scale: 1.12;
+}

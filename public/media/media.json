@@ -1,0 +1,41 @@
+{
+  "promo": "promo.mp4",
+  "loop": "promo-loop.mp4",
+  "poster": {
+    "r": 104,
+    "g": 88,
+    "b": 72
+  },
+  "stills": {
+    "stage-empty": {
+      "r": 56,
+      "g": 8,
+      "b": 8
+    },
+    "puppet-hero": {
+      "r": 104,
+      "g": 88,
+      "b": 72
+    },
+    "puppet-duel": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "stage-host": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "puppet-elder": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    },
+    "puppet-rival": {
+      "r": 8,
+      "g": 8,
+      "b": 8
+    }
+  }
+}

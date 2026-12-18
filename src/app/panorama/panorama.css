@@ -1,0 +1,218 @@
+.pano {
+  --pano-ui: 0;
+  position: absolute;
+  inset: 0;
+  z-index: 50;
+  overflow: hidden;
+  background: #0a0a0c;
+  color: #f4f2ec;
+  outline: none;
+  will-change: clip-path;
+}
+
+.pano__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  touch-action: none;
+  cursor: grab;
+}
+
+.pano__cover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  object-fit: cover;
+  pointer-events: none;
+  will-change: opacity;
+}
+
+.pano__canvas:active {
+  cursor: grabbing;
+}
+
+.pano__pins {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+}
+
+.pano-pin {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 44px;
+  height: 44px;
+  margin: -22px 0 0 -22px;
+  padding: 0;
+  border: 0;
+  border-radius: 50%;
+  background: none;
+  pointer-events: auto;
+  cursor: pointer;
+  opacity: var(--pano-ui);
+}
+
+.pano-pin__dot {
+  position: absolute;
+  inset: 13px;
+  border-radius: 50%;
+  background: #f4f2ec;
+  box-shadow: 0 0 0 4px rgba(255, 255, 255, 0.22), 0 4px 14px rgba(0, 0, 0, 0.4);
+  transition: scale var(--spring-release-duration) var(--spring-release), background-color 160ms ease;
+}
+
+.pano-pin.is-selected .pano-pin__dot {
+  background: var(--accent);
+  scale: 1.25;
+}
+
+.pano-pin__ring {
+  position: absolute;
+  inset: 8px;
+  border-radius: 50%;
+  border: 1.5px solid rgba(255, 255, 255, 0.7);
+  animation: pano-pulse 2.4s ease-out infinite;
+}
+
+@keyframes pano-pulse {
+  0% {
+    scale: 0.6;
+    opacity: 0.9;
+  }
+  100% {
+    scale: 1.6;
+    opacity: 0;
+  }
+}
+
+.pano__top {
+  position: absolute;
+  top: calc(var(--safe-top) + var(--s-2));
+  left: var(--gutter);
+  right: var(--gutter);
+  display: grid;
+  grid-template-columns: 44px 1fr 44px;
+  align-items: center;
+  gap: var(--s-3);
+  opacity: var(--pano-ui);
+}
+
+.pano__close,
+.pano__gyro {
+  border-radius: 50%;
+  color: #f4f2ec;
+}
+
+.pano__gyro {
+  grid-column: 3;
+}
+
+.pano__gyro[aria-pressed="true"] {
+  background: var(--accent);
+  color: var(--accent-on);
+}
+
+.pano__title {
+  justify-self: center;
+  margin: 0;
+  padding: 10px 18px;
+  border-radius: var(--r-pill);
+  font-size: var(--t-body);
+  font-weight: 600;
+  white-space: nowrap;
+}
+
+.pano__hint {
+  position: absolute;
+  left: 50%;
+  bottom: calc(var(--safe-bottom) + 96px);
+  display: flex;
+  align-items: center;
+  gap: var(--s-2);
+  margin: 0;
+  padding: 10px 18px;
+  translate: -50% 0;
+  border-radius: var(--r-pill);
+  font-size: var(--t-body);
+  opacity: var(--pano-ui);
+  pointer-events: none;
+  transition: opacity 400ms ease, scale var(--spring-soft-duration) var(--spring-soft);
+}
+
+.pano__hint .icon {
+  width: 22px;
+  height: 22px;
+}
+
+.pano__hint.is-gone {
+  opacity: 0;
+  scale: 0.9;
+}
+
+.pano__scenes {
+  position: absolute;
+  left: 50%;
+  bottom: calc(var(--safe-bottom) + var(--s-5));
+  display: flex;
+  gap: var(--s-1);
+  padding: var(--s-1);
+  translate: -50% 0;
+  border-radius: var(--r-pill);
+  opacity: var(--pano-ui);
+}
+
+.pano__scene {
+  min-height: 44px;
+  padding: 0 var(--s-4);
+  border: 0;
+  border-radius: var(--r-pill);
+  background: transparent;
+  color: rgba(244, 242, 236, 0.75);
+  font-size: var(--t-body);
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+}
+
+.pano__scene[aria-pressed="true"] {
+  background: rgba(255, 255, 255, 0.16);
+  color: #f4f2ec;
+  font-weight: 600;
+}
+
+.pano-card {
+  position: absolute;
+  left: var(--gutter);
+  right: var(--gutter);
+  bottom: calc(var(--safe-bottom) + var(--s-5));
+  z-index: 2;
+  display: grid;
+  gap: var(--s-2);
+  padding: var(--s-5);
+  border-radius: var(--r-card);
+  visibility: hidden;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.pano-card.is-open {
+  pointer-events: auto;
+}
+
+.pano-card__title {
+  margin: 0;
+  font-size: var(--t-headline);
+  font-weight: 700;
+}
+
+.pano-card__text {
+  margin: 0;
+  color: rgba(244, 242, 236, 0.78);
+}
+
+.pano-card__action {
+  justify-self: start;
+  margin-top: var(--s-2);
+}

@@ -1,0 +1,101 @@
+.device {
+  --screen-w: 412px;
+  --screen-h: 915px;
+  --bezel: 11px;
+  position: relative;
+  scale: var(--device-scale, 1);
+  transition: scale 260ms ease;
+}
+
+.device__body {
+  position: relative;
+  width: calc(var(--screen-w) + var(--bezel) * 2);
+  height: calc(var(--screen-h) + var(--bezel) * 2);
+  padding: var(--bezel);
+  border-radius: calc(var(--r-screen) + var(--bezel));
+  background: #111113;
+  box-shadow:
+    inset 0 0 0 1.5px rgba(255, 255, 255, 0.1),
+    inset 0 1px 0 1.5px rgba(255, 255, 255, 0.08),
+    0 0 0 1px rgba(0, 0, 0, 0.55),
+    0 14px 28px rgba(0, 0, 0, 0.28),
+    0 44px 90px rgba(0, 0, 0, 0.42);
+}
+
+:root[data-scheme="light"] .device__body {
+  box-shadow:
+    inset 0 0 0 1.5px rgba(255, 255, 255, 0.12),
+    inset 0 1px 0 1.5px rgba(255, 255, 255, 0.1),
+    0 0 0 1px rgba(0, 0, 0, 0.4),
+    0 14px 28px rgba(60, 48, 24, 0.16),
+    0 44px 90px rgba(60, 48, 24, 0.22);
+}
+
+.device__screen {
+  position: relative;
+  width: var(--screen-w);
+  height: var(--screen-h);
+  overflow: hidden;
+  border-radius: var(--r-screen);
+  background: #000;
+  isolation: isolate;
+}
+
+.device__app {
+  display: block;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.device__camera {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  width: 12px;
+  height: 12px;
+  translate: -50% 0;
+  border-radius: 50%;
+  background: radial-gradient(circle at 38% 36%, #23252c 0 22%, #050506 48%);
+  box-shadow: 0 0 0 1.5px #0a0a0b;
+  pointer-events: none;
+}
+
+.device__gesture {
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  width: 108px;
+  height: 4px;
+  translate: -50% 0;
+  border-radius: var(--r-pill);
+  pointer-events: none;
+  transition: background-color 240ms ease;
+}
+
+.device__gesture[data-surface="light"] {
+  background: rgba(20, 18, 12, 0.62);
+}
+
+.device__gesture[data-surface="dark"] {
+  background: rgba(255, 255, 255, 0.72);
+}
+
+.device__key {
+  position: absolute;
+  right: -3px;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+  background: #1b1b1e;
+  box-shadow: inset -1px 0 0 rgba(255, 255, 255, 0.08);
+}
+
+.device__key--volume {
+  top: 190px;
+  height: 104px;
+}
+
+.device__key--power {
+  top: 326px;
+  height: 64px;
+}

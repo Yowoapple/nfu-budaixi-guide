@@ -1,0 +1,39 @@
+.field {
+  display: grid;
+  gap: var(--s-2);
+}
+
+.field__label {
+  font-size: var(--t-body);
+  font-weight: 600;
+  color: var(--ink-2);
+}
+
+.field__input {
+  width: 100%;
+  height: 56px;
+  padding: 0 var(--s-4);
+  border: 0;
+  border-radius: var(--r-control);
+  background: var(--surface-2);
+  color: var(--ink);
+  font: inherit;
+  font-size: var(--t-body);
+  box-shadow: inset 0 0 0 1px var(--line);
+  outline: none;
+  transition: box-shadow 160ms ease;
+  user-select: text;
+  -webkit-user-select: text;
+}
+
+.field__input::placeholder {
+  color: var(--ink-3);
+}
+
+.field__input:focus {
+  box-shadow: inset 0 0 0 2px var(--accent);
+}
+
+.field.is-invalid .field__input {
+  box-shadow: inset 0 0 0 2px var(--brick-brand);
+}

@@ -1,0 +1,91 @@
+.pages {
+  position: absolute;
+  inset: 0;
+  z-index: 5;
+  pointer-events: none;
+}
+
+.page {
+  --page-bg: 1;
+  --page-content: 1;
+  position: absolute;
+  inset: 0;
+  overflow: hidden;
+  pointer-events: auto;
+  box-shadow: -18px 0 40px rgba(0, 0, 0, calc(var(--page-bg) * 0.18));
+  will-change: transform;
+}
+
+.page::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: var(--bg);
+  opacity: var(--page-bg);
+  pointer-events: none;
+}
+
+.page__scroll {
+  position: absolute;
+  inset: 0;
+  overflow-x: hidden;
+  overflow-y: auto;
+  overscroll-behavior: none;
+  scrollbar-width: none;
+}
+
+.page__scroll::-webkit-scrollbar {
+  display: none;
+}
+
+.page__fade {
+  opacity: var(--page-content);
+  transform: translate3d(0, calc((1 - var(--page-content)) * 18px), 0);
+}
+
+.page__bar {
+  position: absolute;
+  top: calc(var(--safe-top) + var(--s-2));
+  left: var(--gutter);
+  right: var(--gutter);
+  z-index: 3;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  pointer-events: none;
+  opacity: var(--page-content);
+}
+
+.page__bar > * {
+  pointer-events: auto;
+}
+
+.page__back {
+  border-radius: 50%;
+}
+
+.page__hero {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  background: var(--surface-2);
+}
+
+.page__body {
+  display: grid;
+  gap: var(--s-7);
+  padding: var(--s-6) var(--gutter) var(--chrome-bottom);
+}
+
+.page__top {
+  padding-top: calc(var(--safe-top) + var(--s-2) + 44px + var(--s-5));
+}
+
+.page-clone {
+  position: absolute;
+  z-index: 6;
+  object-fit: cover;
+  pointer-events: none;
+  will-change: left, top, width, height;
+}

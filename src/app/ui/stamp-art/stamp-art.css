@@ -1,0 +1,29 @@
+.stamp-mini {
+  position: relative;
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  border-radius: var(--r-control);
+  color: var(--ink-2);
+}
+
+.stamp-mini.is-done {
+  background: var(--paper-brand);
+}
+
+.stamp-mini__print,
+.stamp-mini__outline {
+  width: 74%;
+  max-width: 48px;
+  height: auto;
+  pointer-events: none;
+  user-select: none;
+}
+
+.stamp-mini__outline {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
+  stroke-linecap: round;
+  stroke-dasharray: 3 5;
+}

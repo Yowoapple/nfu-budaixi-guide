@@ -1,0 +1,67 @@
+.splash {
+  --curtain: 0;
+  position: absolute;
+  inset: 0;
+  z-index: 80;
+  display: grid;
+  grid-template-rows: 1fr auto;
+  justify-items: center;
+  padding: var(--safe-top) var(--s-4) calc(var(--safe-bottom) + var(--s-8));
+  overflow: hidden;
+  background: var(--paper-brand);
+  box-shadow: 0 30px 60px rgba(0, 0, 0, calc(var(--curtain) * 0.5));
+  color-scheme: light;
+  touch-action: none;
+  cursor: grab;
+  will-change: transform;
+}
+
+.splash__art {
+  align-self: center;
+  width: min(100%, 440px);
+  height: auto;
+  translate: 0 4%;
+  pointer-events: none;
+}
+
+.splash__maker {
+  width: 172px;
+  height: auto;
+  pointer-events: none;
+}
+
+.splash[data-state="idle"] .splash__art {
+  opacity: 0;
+  scale: 0.94;
+  translate: 0 7%;
+  filter: blur(6px);
+}
+
+.splash[data-state="idle"] .splash__maker {
+  opacity: 0;
+}
+
+.splash[data-state="shown"] .splash__art {
+  opacity: 1;
+  scale: 1;
+  translate: 0 4%;
+  filter: blur(0);
+  transition:
+    scale var(--spring-enter-duration) var(--spring-enter),
+    translate var(--spring-enter-duration) var(--spring-enter),
+    opacity var(--spring-focus-duration) var(--spring-focus),
+    filter var(--spring-focus-duration) var(--spring-focus);
+}
+
+.splash[data-state="shown"] .splash__maker {
+  opacity: 1;
+  transition: opacity var(--spring-focus-duration) var(--spring-focus) 380ms;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .splash[data-state="idle"] .splash__art {
+    scale: 1;
+    translate: 0 4%;
+    filter: none;
+  }
+}
